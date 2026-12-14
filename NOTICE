@@ -1,0 +1,13 @@
+Community AI Exit Kit (CAIEK)
+Project lead and applicant: Dr. Nguyen Thanh Quang
+Independent research; no Mozilla Foundation funding or endorsement.
+
+The project lead approved Apache License 2.0 for CAIEK material that he is
+legally authorized to license on 14 December 2026. See LICENSE for the full
+terms. No exclusive copyright ownership or rights in third-party components
+are asserted by this notice. This is attribution, not an amendment to the license.
+
+The source, synthetic fixtures, tests and technical documents were developed
+with AI assistance. See docs/PROVENANCE.md for the development and validation
+record. Python and referenced GitHub Actions are not bundled here; their
+respective upstream terms apply. See docs/THIRD_PARTY.md.

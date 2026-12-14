@@ -1,0 +1,10 @@
+{
+  "dataset_id": "fictional_community_01",
+  "as_of": "2026-12-14",
+  "tasks": [
+    {"service_id": "library_hours", "weight": 30, "question": "What hours does the fictional library open?", "status": "SOURCE_AVAILABLE", "source_id": "library", "source_ref": "synthetic:library-schedule-v1", "expected_content": "Synthetic only: the fictional library opens from 09:00 to 16:00."},
+    {"service_id": "volunteer_registration", "weight": 25, "question": "On which day is volunteer registration? (Information only.)", "status": "SOURCE_AVAILABLE", "source_id": "volunteer", "source_ref": "synthetic:volunteer-notice-v1", "expected_content": "Synthetic only: volunteer registration takes place on Tuesdays."},
+    {"service_id": "resource_directory", "weight": 20, "question": "Where is the printed resource directory?", "status": "SOURCE_AVAILABLE", "source_id": "directory", "source_ref": "synthetic:directory-v1", "expected_content": "Synthetic only: the fictional community centre maintains a printed resource directory at its reception desk."},
+    {"service_id": "open_ended_qa", "weight": 25, "question": "Can the open-ended AI service answer arbitrary questions?", "status": "UNAVAILABLE", "reason": "AI_REQUIRED_NOT_IMPLEMENTED"}
+  ]
+}

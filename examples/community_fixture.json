@@ -1,0 +1,74 @@
+{
+  "policy": {
+    "dataset_id": "fictional_community_01",
+    "classification": "synthetic",
+    "approved_by": "Fictional community steward (test fixture only)",
+    "allow_recovery": true,
+    "valid_until": "2028-12-31"
+  },
+  "services": [
+    {
+      "id": "library_hours",
+      "title": "Library opening-hours information",
+      "weight": 30,
+      "mode": "source_lookup",
+      "record_id": "library"
+    },
+    {
+      "id": "volunteer_registration",
+      "title": "Volunteer registration information",
+      "weight": 25,
+      "mode": "source_lookup",
+      "record_id": "volunteer"
+    },
+    {
+      "id": "resource_directory",
+      "title": "Resource directory location information",
+      "weight": 20,
+      "mode": "source_lookup",
+      "record_id": "directory"
+    },
+    {
+      "id": "open_ended_qa",
+      "title": "Open-ended AI question answering",
+      "weight": 25,
+      "mode": "ai_required",
+      "record_id": null
+    }
+  ],
+  "documents": [
+    {
+      "id": "library",
+      "title": "Fictional library schedule",
+      "content": "Synthetic only: the fictional library opens from 09:00 to 16:00.",
+      "source_ref": "synthetic:library-schedule-v1",
+      "valid_until": "2027-12-31",
+      "rights": {
+        "allow_export": true,
+        "allow_recovery": true
+      }
+    },
+    {
+      "id": "volunteer",
+      "title": "Fictional volunteer office",
+      "content": "Synthetic only: volunteer registration takes place on Tuesdays.",
+      "source_ref": "synthetic:volunteer-notice-v1",
+      "valid_until": "2027-12-31",
+      "rights": {
+        "allow_export": true,
+        "allow_recovery": true
+      }
+    },
+    {
+      "id": "directory",
+      "title": "Fictional resource directory",
+      "content": "Synthetic only: the fictional community centre maintains a printed resource directory at its reception desk.",
+      "source_ref": "synthetic:directory-v1",
+      "valid_until": "2027-12-31",
+      "rights": {
+        "allow_export": true,
+        "allow_recovery": true
+      }
+    }
+  ]
+}

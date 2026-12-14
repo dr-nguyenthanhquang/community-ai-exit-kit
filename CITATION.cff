@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you refer to this research demonstrator, please cite this version and its validation scope."
+title: "Community AI Exit Kit (CAIEK)"
+type: software
+version: "0.1.2"
+authors:
+  - family-names: Quang
+    given-names: Nguyen Thanh
+    orcid: "https://orcid.org/0009-0003-7015-8786"
+license: Apache-2.0
+abstract: "An AI-assisted, synthetic source-availability research demonstrator. Not a production AI recovery system. This is a private publication candidate, not a released or externally validated product."

@@ -1,0 +1,75 @@
+{
+  "as_of": "2026-12-14",
+  "dataset_id": "fictional_community_01",
+  "format": "caiek-source-availability-report-2",
+  "kit_format": "caiek-synthetic-1",
+  "limitations": [
+    "Synthetic fixture; no real provider outage or model migration.",
+    "Source availability is not semantic task completion or minimum service coverage.",
+    "Rights and approval are declarations, not legal verification.",
+    "Digest pin must be independently trusted; no digital signature."
+  ],
+  "manifest_sha256": "67e1b5a5a642549561612ce1d965abddc48b16e70ff695348bb200ee4284f1fc",
+  "metrics": {
+    "available_source_count": 3,
+    "available_source_weight": 75,
+    "total_count": 4,
+    "total_weight": 100,
+    "weighted_source_availability_percent": 75.0
+  },
+  "mode": "source_only_no_ai",
+  "semantic_service_recovery": "NOT_ASSESSED",
+  "services": [
+    {
+      "reason": null,
+      "service_id": "library_hours",
+      "source": {
+        "content": "Synthetic only: the fictional library opens from 09:00 to 16:00.",
+        "id": "library",
+        "source_ref": "synthetic:library-schedule-v1",
+        "title": "Fictional library schedule",
+        "valid_until": "2027-12-31"
+      },
+      "status": "SOURCE_AVAILABLE",
+      "title": "Library opening-hours information",
+      "weight": 30
+    },
+    {
+      "reason": null,
+      "service_id": "volunteer_registration",
+      "source": {
+        "content": "Synthetic only: volunteer registration takes place on Tuesdays.",
+        "id": "volunteer",
+        "source_ref": "synthetic:volunteer-notice-v1",
+        "title": "Fictional volunteer office",
+        "valid_until": "2027-12-31"
+      },
+      "status": "SOURCE_AVAILABLE",
+      "title": "Volunteer registration information",
+      "weight": 25
+    },
+    {
+      "reason": null,
+      "service_id": "resource_directory",
+      "source": {
+        "content": "Synthetic only: the fictional community centre maintains a printed resource directory at its reception desk.",
+        "id": "directory",
+        "source_ref": "synthetic:directory-v1",
+        "title": "Fictional resource directory",
+        "valid_until": "2027-12-31"
+      },
+      "status": "SOURCE_AVAILABLE",
+      "title": "Resource directory location information",
+      "weight": 20
+    },
+    {
+      "reason": "AI_REQUIRED_NOT_IMPLEMENTED",
+      "service_id": "open_ended_qa",
+      "source": null,
+      "status": "UNAVAILABLE",
+      "title": "Open-ended AI question answering",
+      "weight": 25
+    }
+  ],
+  "synthetic": true
+}

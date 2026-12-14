@@ -1,0 +1,28 @@
+{
+  "checks": [
+    {
+      "expected_status": "SOURCE_AVAILABLE",
+      "pass": true,
+      "service_id": "library_hours"
+    },
+    {
+      "expected_status": "SOURCE_AVAILABLE",
+      "pass": true,
+      "service_id": "volunteer_registration"
+    },
+    {
+      "expected_status": "SOURCE_AVAILABLE",
+      "pass": true,
+      "service_id": "resource_directory"
+    },
+    {
+      "expected_status": "UNAVAILABLE",
+      "pass": true,
+      "service_id": "open_ended_qa"
+    }
+  ],
+  "passed": 4,
+  "result": "PASS",
+  "scope": "Fixed synthetic task oracle; exact source content and expected unavailability; not real-world semantic validation.",
+  "total": 4
+}

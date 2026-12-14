@@ -1,0 +1,8 @@
+[project]
+name = "caiek-demonstrator"
+version = "0.1.2"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+description = "Synthetic, portable source availability demonstrator"
+requires-python = ">=3.12"
+dependencies = []

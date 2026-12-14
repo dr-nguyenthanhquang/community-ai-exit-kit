@@ -1,0 +1,56 @@
+{
+  "limitations": [
+    "No real API or LLM executed.",
+    "No OS-enforced isolation or independent operator test.",
+    "Synthetic source availability and fixed task acceptance, not an empirical effectiveness estimate."
+  ],
+  "metrics": {
+    "available_source_count": 3,
+    "available_source_weight": 75,
+    "total_count": 4,
+    "total_weight": 100,
+    "weighted_source_availability_percent": 75.0
+  },
+  "provider_side_removed": true,
+  "result": "PASS",
+  "service_status": {
+    "library_hours": "SOURCE_AVAILABLE",
+    "open_ended_qa": "UNAVAILABLE",
+    "resource_directory": "SOURCE_AVAILABLE",
+    "volunteer_registration": "SOURCE_AVAILABLE"
+  },
+  "simulation": "provider-side staging removed; separate child process",
+  "task_acceptance": {
+    "checks": [
+      {
+        "expected_status": "SOURCE_AVAILABLE",
+        "pass": true,
+        "service_id": "library_hours"
+      },
+      {
+        "expected_status": "SOURCE_AVAILABLE",
+        "pass": true,
+        "service_id": "volunteer_registration"
+      },
+      {
+        "expected_status": "SOURCE_AVAILABLE",
+        "pass": true,
+        "service_id": "resource_directory"
+      },
+      {
+        "expected_status": "UNAVAILABLE",
+        "pass": true,
+        "service_id": "open_ended_qa"
+      }
+    ],
+    "passed": 4,
+    "result": "PASS",
+    "scope": "Fixed synthetic task oracle; exact source content and expected unavailability; not real-world semantic validation.",
+    "total": 4
+  },
+  "verified": {
+    "dataset_id": "fictional_community_01",
+    "manifest_sha256": "67e1b5a5a642549561612ce1d965abddc48b16e70ff695348bb200ee4284f1fc",
+    "status": "VERIFIED"
+  }
+}

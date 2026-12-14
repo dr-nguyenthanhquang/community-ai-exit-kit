@@ -1,0 +1,41 @@
+"""Explicit, reviewed candidate inventory; not derived from mutable manifest."""
+FILES = frozenset('''
+.gitattributes
+.gitignore
+CHANGELOG.md
+CITATION.cff
+HUONG_DAN_WINDOWS.md
+LICENSE
+NOTICE
+README.md
+SECURITY.md
+caiek/__init__.py
+caiek/__main__.py
+caiek/acceptance.py
+caiek/core.py
+caiek/output.py
+docs/ARCHITECTURE.md
+docs/PHASE_2.7.4.md
+docs/PHASE_2_REPORT.md
+docs/PROVENANCE.md
+docs/RELEASE_GATE.md
+docs/RESEARCH_PROTOCOL.md
+docs/TECHNICAL_SPEC.md
+docs/THIRD_PARTY.md
+docs/ci/tests.yml.example
+examples/community_fixture.json
+examples/task_expectations.json
+pyproject.toml
+results/demo_evidence.json
+results/manifest-pin.txt
+results/recovery_report.json
+results/task_acceptance.json
+scripts/release_inventory.py
+scripts/run_demo.py
+scripts/stage_release.py
+scripts/validate_candidate.py
+scripts/verify_package.py
+tests/test_core.py
+tests/test_regression.py
+'''.split())
+MANIFEST = 'PACKAGE_SHA256SUMS.json'
