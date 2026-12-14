@@ -1,9 +1,9 @@
-# Hướng dẫn Windows — CAIEK v0.1.2
+# Hướng dẫn Windows — CAIEK v0.1.3
 
-Giữ nguyên v0.1.0, v0.1.1, local_runs cũ và Audit Package. Giải nén bản mới vào `D:\MOZILLA_2027\community-ai-exit-kit-v0.1.2`. Mở PowerShell tại thư mục mới, dùng Python 3.12.6 như trước. Tạo venv mới, không copy venv cũ. Không cần pip install, GPU, API key. Dùng ổ NTFS có hỗ trợ hard link.
+Giữ nguyên v0.1.0, v0.1.1, v0.1.2, local_runs cũ và Audit Package. Giải nén bản mới vào `D:\MOZILLA_2027\community-ai-exit-kit-v0.1.3`. Mở PowerShell tại thư mục mới, dùng Python 3.12.6 như trước. Tạo venv mới, không copy venv cũ. Không cần pip install, GPU, API key. Dùng ổ NTFS có hỗ trợ hard link.
 
 ```powershell
-cd D:\MOZILLA_2027\community-ai-exit-kit-v0.1.2
+cd D:\MOZILLA_2027\community-ai-exit-kit-v0.1.3
 py -3.12 -m venv .venv
 .\.venv\Scripts\python.exe --version
 ```
@@ -22,7 +22,7 @@ Kỳ vọng 57 test (35 adapted + 22 regression), có thể 56 PASS + 1 SKIP n�
 Sau khi kiểm toán và nếu muốn tạo bản xem trước local, không upload:
 
 ```powershell
-.\.venv\Scripts\python.exe -B -X utf8 scripts\stage_release.py --out ..\CAIEK_v0.1.2_review_preview --expected-manifest-sha256 $pin
+.\.venv\Scripts\python.exe -B -X utf8 scripts\stage_release.py --out ..\CAIEK_v0.1.3_review_preview --expected-manifest-sha256 $pin
 ```
 
-Không bật GitHub Actions, không push hoặc công khai trước khi quyền sở hữu và release gate được duyệt. Gửi `validation_summary.json` và nếu có lỗi `unit_tests.txt`/`demo_stdout.txt`. v0.1.2 dùng lại bốn reference files nguyên byte từ v0.1.1; manifest package mới khác. Sau stage, kiểm tra độc lập: `python -B -X utf8 scripts/verify_package.py --root ..\CAIEK_v0.1.2_review_preview --expected-manifest-sha256 $pin --strict`. License đã được chấp thuận trong phạm vi quyền hợp pháp; chưa có phê duyệt đưa lên GitHub.
+Không bật GitHub Actions hoặc công khai repository. Chủ dự án đã đồng ý cập nhật v0.1.3 lên GitHub Private và tắt Actions ở cấp repository. Đây là phê duyệt có phạm vi; các thao tác vẫn cần được thực thi và kiểm toán riêng. Gửi `validation_summary.json` và nếu có lỗi `unit_tests.txt`/`demo_stdout.txt`. v0.1.3 dùng lại bốn reference files nguyên byte từ v0.1.2; manifest package mới khác. Sau stage, kiểm tra độc lập: `python -B -X utf8 scripts/verify_package.py --root ..\CAIEK_v0.1.3_review_preview --expected-manifest-sha256 $pin --strict`. Dùng bộ công cụ cập nhật Git riêng; không chạy lại helper v0.1.2 dành cho repository trống. Không force-push, không sửa lịch sử và không tạo release/tag công khai.

@@ -1,6 +1,6 @@
 # Community AI Exit Kit (CAIEK)
 
-**v0.1.2 — licensed publication candidate; private review only, not approved for remote deployment or public distribution.**
+**v0.1.3 — documentation and metadata update of the validated v0.1.2 research demonstrator. Prepared for private review and deployment; public release not authorized at preparation.**
 
 CAIEK is an AI-assisted research demonstrator exploring whether essential community information remains accessible when an AI provider is unavailable. This version packages declared synthetic information and policy, checks a separately trusted manifest digest, and retrieves mapped sources without calling a model. It does not restore an actual AI application, complete real transactions, or demonstrate community adoption.
 
@@ -31,8 +31,12 @@ Read [architecture](docs/ARCHITECTURE.md), [specification](docs/TECHNICAL_SPEC.m
 
 ## Validation history and license
 
-The applicant personally executed v0.1.0 and v0.1.1 on Windows/Python 3.12.6. For v0.1.1, the supplied record reports 56 tests passed, 1 documented symlink skip, 22/22 regression tests passed, WSA 75%, fixed-task acceptance 4/4 (including expected unavailability), and 4/4 byte-identical reference outputs compared with Linux. This is prior-version synthetic evidence; the new candidate requires a fresh Windows replay.
+The applicant personally configured Windows/Python 3.12.6 and executed v0.1.0, v0.1.1 and v0.1.2. The supplied v0.1.2 record reports 56 of 57 tests passed, one documented permission-related symlink skip, 22/22 regression tests passed, zero failures/errors, and 4/4 byte-identical reference outputs compared with Linux/Python 3.13.5 (57/57 tests passed). WSA was 75% and fixed-task acceptance was 4/4 for the fictional fixture. The v0.1.2 private GitHub deployment was verified by the applicant using a fresh clone: all 38 files and Git blobs matched the locked candidate, with the same commit on local and remote main.
 
-The project lead approved Apache-2.0 for CAIEK material he is authorized to license. See [LICENSE](LICENSE), [NOTICE](NOTICE), [third-party review](docs/THIRD_PARTY.md) and [provenance](docs/PROVENANCE.md). No third-party rights or exclusive copyright are asserted. Citation metadata is in [CITATION.cff](CITATION.cff). No release date or DOI is assigned. This version has an inactive CI example only. Full personal source/rights review and separate deployment/publication approval remain open.
+v0.1.3 updates documentation, version metadata and the package manifest only. The recovery, acceptance, output and validation logic, fixture, oracle, all 57 test cases and four reference files are unchanged. The historical results above describe v0.1.2, not independent validation of v0.1.3. Re-run the gated validation for this exact candidate and retain its separate evidence before deployment. Historical phase reports preserve their original decisions and pending states; the current [release gate](docs/RELEASE_GATE.md) and [provenance](docs/PROVENANCE.md) supersede those status statements.
 
-Independent research; no Mozilla award, endorsement or funded deployment. AI-assisted implementation, oracle, tests and documents; no community pilot or independent operator validation. See [security scope](SECURITY.md) and [release gate](docs/RELEASE_GATE.md).
+The project lead approved Apache-2.0 for CAIEK material he is authorized to license and confirmed source/rights review and private deployment on 14 December 2026. See [LICENSE](LICENSE), [NOTICE](NOTICE), [third-party review](docs/THIRD_PARTY.md) and [provenance](docs/PROVENANCE.md). These owner declarations do not establish exclusive copyright or independent legal clearance of every component. Cite the exact version using [CITATION.cff](CITATION.cff). No public release date or DOI is assigned at preparation.
+
+CI is deliberately deferred. The example under `docs/ci/` is inert; no GitHub-hosted CI has been executed as of the 14 December 2026 audit. Repository-level disablement was approved, but must be verified separately on GitHub. Local validation is the current alternative; no CI badge or supply-chain security certification is claimed.
+
+Independent research; no Mozilla award, endorsement or funded deployment. Architecture, implementation, fixture, oracle, tests and documents were developed with AI assistance. The applicant performed the Windows validation, human review (as declared), version and license approvals, Git setup, private deployment and remote integrity verification. No community pilot or independent operator validation. See [security scope](SECURITY.md) and [release gate](docs/RELEASE_GATE.md).

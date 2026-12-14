@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.3 — documentation and metadata candidate (private)
+
+- Reconcile the v0.1.2 Windows validation and verified private GitHub deployment with the current documentation.
+- Record owner review, scoped licence approval, AI-assisted provenance and the upstream pin review.
+- Document the approved repository-level Actions disablement as a separate operation requiring evidence; keep the workflow example inert.
+- Update citation and version metadata and regenerate the package manifest. Retain all 38 paths, recovery logic, fixture, oracle, tests and reference outputs.
+- Keep public release on HOLD; no tag, DOI, release date or security certification is assigned.
+
 ## 0.1.2 — licensed publication candidate (private)
 
 - Record scoped Apache-2.0 approval and independent-project declaration; add full license, notice, citation and security documentation.

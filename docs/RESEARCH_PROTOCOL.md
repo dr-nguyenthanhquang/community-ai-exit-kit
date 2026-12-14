@@ -1,6 +1,6 @@
-# Preliminary research protocol v0.1.2
+# Preliminary research protocol v0.1.3
 
-The technical behavior and fixed synthetic protocol are unchanged from v0.1.1. Only packaging, release metadata and documentation changed in v0.1.2.
+The technical behavior and fixed synthetic protocol are unchanged from v0.1.1. v0.1.2 and v0.1.3 change packaging/version metadata and documentation only.
 
 Research hypothesis: portable source availability may preserve some useful community information when an AI-dependent service is unavailable. The current demonstrator tests this hypothesis only at the structural, fixed-fixture level; no causal or empirical claim.
 

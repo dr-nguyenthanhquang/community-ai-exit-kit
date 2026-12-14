@@ -1,6 +1,6 @@
-# Technical specification v0.1.2
+# Technical specification v0.1.3
 
-The technical behavior and fixed synthetic protocol are unchanged from v0.1.1. Only packaging, release metadata and documentation changed in v0.1.2.
+The technical behavior and fixed synthetic protocol are unchanged from v0.1.1. v0.1.2 and v0.1.3 change packaging/version metadata and documentation only.
 
 Scope: synthetic source-only recovery. Kit format `caiek-synthetic-1` remains unchanged; the fixture service titles and report schema change. The new report format `caiek-source-availability-report-2` identifies `kit_format` separately. No backward-compatible metric aliases: consumers must migrate deliberately. A previous kit is structurally readable but the fixed task oracle applies only to the stated fixture/date.
 
