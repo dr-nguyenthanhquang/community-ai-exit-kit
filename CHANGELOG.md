@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.4 — research positioning and documentation refinement (private)
+
+- Foreground research objectives and project-lead contributions while retaining explicit AI-assisted development provenance.
+- Record the supplied v0.1.3 validation, private remote verification and Actions disablement.
+- Update documentation, citation/version metadata and manifest only; preserve the fixed 38-path inventory, recovery logic, fixture, oracle, all 57 tests and four reference outputs.
+- Public release and CI activation remain on HOLD. No public release date or DOI assigned.
+
 ## 0.1.3 — documentation and metadata candidate (private)
 
 - Reconcile the v0.1.2 Windows validation and verified private GitHub deployment with the current documentation.

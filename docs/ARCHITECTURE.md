@@ -1,6 +1,6 @@
-# Architecture and trust boundary v0.1.3
+# Architecture and trust boundary v0.1.4
 
-The technical behavior and fixed synthetic protocol are unchanged from v0.1.1. v0.1.2 and v0.1.3 change packaging/version metadata and documentation only.
+The technical behavior and fixed synthetic protocol are unchanged from v0.1.1. v0.1.2 through v0.1.4 change packaging/version metadata and documentation only.
 
 ```mermaid
 flowchart TD

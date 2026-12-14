@@ -1,4 +1,4 @@
-# Development provenance — v0.1.3
+# Development provenance — v0.1.4
 
 ## Independent project and authorization
 
@@ -12,6 +12,10 @@ The applicant personally prepared a strict 38-file release preview, installed Gi
 
 ## v0.1.3 scope and approvals
 
-The project lead subsequently approved disabling GitHub Actions and preparing/deploying the documentation and release-metadata update v0.1.3 privately, explicitly withholding public release authorization. Actual disablement and private update require separate execution evidence; approval alone is not proof of either. No new recovery algorithm, real dataset, task oracle, tests or reference results are introduced. Preserve all previous versions and private audit evidence. Prior reports are historical. Cross-project source/contract comparison and the absence of all third-party rights conflicts have not been independently established. No independent ground truth, proven novelty, sole human authorship, real LLM recovery, community co-design, pilot or externally demonstrated effectiveness is claimed.
+The project lead subsequently approved disabling GitHub Actions and preparing/deploying the documentation and release-metadata update v0.1.3 privately, explicitly withholding public release authorization. The applicant supplied execution logs confirming repository-level Actions disablement, v0.1.3 Windows validation (56 PASS, one documented symlink skip, 22/22 regression tests, 0 failures/errors, 1.674 s, four byte-identical references, exit code 0), private push and fresh remote clone verification (38/38 files and blobs, both commits preserved, repository PRIVATE, Actions disabled). The verified v0.1.3 commit is `d55f38749618f2f661666dd5bbe3b7aa2e5fe784`. These are applicant-provided execution records, not an independent authenticated inspection. No new recovery algorithm, real dataset, task oracle, tests or reference results are introduced. Preserve all previous versions and private audit evidence. Prior reports are historical. Cross-project source/contract comparison and the absence of all third-party rights conflicts have not been independently established. No independent ground truth, proven novelty, sole human authorship, real LLM recovery, community co-design, pilot or externally demonstrated effectiveness is claimed.
 
 The applicant should describe his actual contributions and the substantive AI assistance in his own words when using this work in applications. Public release requires separate, explicit permission for the exact repository history and candidate.
+
+## v0.1.4 documentation refinement
+
+The project lead approved the researcher-led wording for the README. This revision foregrounds the research objectives and actual human governance, review and validation activities, without changing or diminishing the substantive AI contribution documented above. Generative AI also assisted this wording and metadata update. No new algorithm, fixture, oracle, test or reference output is introduced. Validation and private deployment of v0.1.4 must be recorded separately; public release and CI activation remain on HOLD.
